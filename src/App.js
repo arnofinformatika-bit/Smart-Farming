@@ -296,7 +296,11 @@ export default function App() {
       </div>
 
       {/* Bottom Mobile / App Tab Bar */}
-      <BottomTabBar activeId={activeId} onSelect={handleSelect} />
+      <BottomTabBar
+        activeId={activeId}
+        onSelect={handleSelect}
+        moreItems={sidebarMenus.slice(3)}
+      />
     </div>
   );
 }

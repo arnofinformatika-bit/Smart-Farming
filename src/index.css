@@ -154,7 +154,7 @@ body {
   display: flex;
   flex-direction: column;
   min-width: 0;
-  padding-bottom: 78px;
+  padding-bottom: 24px;
 }
 
 /* Top Header */
@@ -560,7 +560,7 @@ tr:hover td {
   box-shadow: 0 10px 30px rgba(15, 23, 42, 0.14);
   border-radius: 18px;
   padding: 6px 10px;
-  display: flex;
+  display: none;
   align-items: center;
   gap: 6px;
   z-index: 40;
@@ -591,6 +591,98 @@ tr:hover td {
 .bottom-tab.active {
   color: var(--green-700);
   background: var(--green-100);
+}
+
+/* Menu Lainnya Bottom Sheet */
+.more-sheet-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.35);
+  z-index: 38;
+}
+
+.more-sheet {
+  position: fixed;
+  left: 10px;
+  right: 10px;
+  bottom: 72px;
+  background: var(--white);
+  border: 1px solid var(--slate-200);
+  border-radius: 18px;
+  padding: 14px;
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.18);
+  z-index: 39;
+}
+
+.more-sheet-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--green-950);
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--slate-100);
+}
+
+.more-sheet-close {
+  border: 1px solid var(--slate-200);
+  background: var(--slate-50);
+  color: var(--slate-600);
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.more-sheet-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.more-sheet-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 11px;
+  border-radius: 12px;
+  border: 1px solid var(--slate-200);
+  background: var(--slate-50);
+  color: var(--slate-700);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.more-sheet-item.active {
+  background: var(--green-50);
+  border-color: #86efac;
+  color: var(--green-800);
+}
+
+.more-sheet-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: var(--white);
+  color: var(--green-700);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border: 1px solid var(--slate-200);
+}
+
+.more-sheet-item.active .more-sheet-icon {
+  background: var(--green-600);
+  color: var(--white);
+  border-color: var(--green-600);
 }
 
 .sidebar-backdrop {
@@ -633,6 +725,12 @@ tr:hover td {
   .hero-banner {
     flex-direction: column;
     align-items: flex-start;
+  }
+  .main-wrapper {
+    padding-bottom: 78px;
+  }
+  .bottom-tabbar {
+    display: flex;
   }
 }
 
