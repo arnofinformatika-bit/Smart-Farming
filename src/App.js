@@ -273,6 +273,16 @@ export default function App() {
         </header>
 
         <main className="content-area">
+          {/* Persistent Minimalist Non-Blocking Development Notice */}
+          <div className="dev-notice-float" role="status" aria-live="polite">
+            <span className="dev-modal-dot" aria-hidden="true" />
+            <div className="dev-notice-text">
+              <strong>Website Smart Farming</strong>
+              <span className="dev-notice-sep">·</span>
+              <span>Koperasi JKMS Pringsewu Sedang Dalam Pengembangan Untuk Saat Ini</span>
+            </div>
+          </div>
+
           {ActiveComponent ? (
             <ActiveComponent onNavigate={handleSelect} />
           ) : activeId === 'notifikasi' ? (
@@ -289,16 +299,6 @@ export default function App() {
         onSelect={handleSelect}
         moreItems={sidebarMenus.slice(3)}
       />
-
-      {/* Persistent Minimalist Non-Blocking Development Notice */}
-      <div className="dev-notice-float" role="status" aria-live="polite">
-        <span className="dev-modal-dot" aria-hidden="true" />
-        <div className="dev-notice-text">
-          <strong>Website Smart Farming</strong>
-          <span className="dev-notice-sep">·</span>
-          <span>Koperasi JKMS Pringsewu Sedang Dalam Pengembangan Untuk Saat Ini</span>
-        </div>
-      </div>
     </div>
   );
 }

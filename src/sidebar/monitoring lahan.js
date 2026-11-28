@@ -43,18 +43,20 @@ export default function MonitoringLahan() {
             <div className="card-title">Monitoring Lahan Real-Time (IoT & Citra AI)</div>
             <div className="card-subtitle">Pembaruan terakhir: {lastSync} • Node Sensor Koperasi JKMS</div>
           </div>
-          <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+          <div className="segmented-control" role="tablist" aria-label="Filter Monitoring Lahan">
             {['Semua', 'Normal', 'Perlu Perhatian'].map((tab) => (
               <button
                 key={tab}
-                className={`btn ${filter === tab ? 'btn-primary' : 'btn-outline'}`}
+                role="tab"
+                aria-selected={filter === tab}
+                className={`segmented-btn ${filter === tab ? 'active' : ''}`}
                 onClick={() => setFilter(tab)}
               >
                 {tab}
               </button>
             ))}
-            <button className="btn btn-outline" onClick={handleRefresh}>
-              <RefreshCw size={15} /> Refresh Sensor
+            <button className="segmented-btn" onClick={handleRefresh}>
+              <RefreshCw size={14} /> Refresh Sensor
             </button>
           </div>
         </div>
