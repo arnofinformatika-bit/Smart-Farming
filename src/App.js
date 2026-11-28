@@ -10,7 +10,6 @@ import {
   FileBarChart2,
   Bell,
   User,
-  Menu,
   X,
   AlertTriangle,
   CheckCircle2,
@@ -244,13 +243,6 @@ export default function App() {
         <header className="topbar">
           <div className="topbar-row">
             <div className="topbar-left">
-              <button
-                className="menu-toggle"
-                onClick={() => setSidebarOpen(true)}
-                aria-label="Buka Menu"
-              >
-                <Menu size={20} />
-              </button>
               <div className="topbar-title">
                 <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 2 }}>
                   <span className="sekata-pill">SEKATA • JKMS</span>
@@ -261,10 +253,6 @@ export default function App() {
             </div>
 
             <div className="topbar-actions">
-              <div className="status-chip">
-                <span className="pulse-dot" />
-                IoT Online (4 Node)
-              </div>
               <button
                 className="icon-btn"
                 onClick={() => handleSelect('notifikasi')}

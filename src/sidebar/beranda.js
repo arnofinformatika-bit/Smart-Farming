@@ -28,19 +28,24 @@ export default function Beranda({ onNavigate }) {
       {/* Hero Banner */}
       <div className="hero-banner">
         <div>
-          <span
-            style={{
-              display: 'inline-block',
-              background: 'rgba(255,255,255,0.16)',
-              padding: '4px 12px',
-              borderRadius: 999,
-              fontSize: 11.5,
-              fontWeight: 700,
-              marginBottom: 8,
-            }}
-          >
-            Inovasi Pengembangan Koperasi • SEKATA Pringsewu
-          </span>
+          <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 8, marginBottom: 8 }}>
+            <span
+              style={{
+                display: 'inline-block',
+                background: 'rgba(255,255,255,0.16)',
+                padding: '4px 12px',
+                borderRadius: 999,
+                fontSize: 11.5,
+                fontWeight: 700,
+              }}
+            >
+              Inovasi Pengembangan Koperasi • SEKATA Pringsewu
+            </span>
+            <span className="status-chip">
+              <span className="pulse-dot" />
+              IoT Online (4 Node)
+            </span>
+          </div>
           <h2>Smart Farming Cooperative — Koperasi JKMS</h2>
           <p>
             Sistem pertanian cerdas yang terintegrasi dengan informasi koperasi untuk
